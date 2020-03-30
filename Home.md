@@ -4,7 +4,7 @@
 
 Hier finden Sie Informationen Benutzung, Administration und Entwicklung von **pusl**
 
- * Installation
+ * [Installation](https://github.com/pusl-tud/pusl/wiki/Installation)
  * Datenbankschema
 
 # Benutzerhandbuch
