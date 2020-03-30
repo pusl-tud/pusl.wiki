@@ -1,10 +1,11 @@
-![reser](https://github.com/leonchemnitz/pusl/blob/master/blob/logo/pusl_logo.png?raw=true)
-# Was ist pusl?
+<img src="https://github.com/pusl-tud/pusl/blob/master/blob/logo/pusl_logo.png?raw=true" width="400">
 
-System zur Verwaltung von **P**rüfungen **u**nd **s**tudentischen **L**eistungen
+# Willkommen im pusl Wiki
 
-Entwickelt für die Institute für Verkehr der TU Darmstadt
+Hier finden Sie Informationen Benutzung, Administration und Entwicklung von **pusl**
 
+ * Installation
+ * Datenbankschema
 
 # Benutzerhandbuch
 
