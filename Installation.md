@@ -12,7 +12,7 @@ Befindet man sich im selben Verzeichnis wie die Datei, kann auf Unix-Systemen **
 
 Wurden Veränderungen am Quellcode durchgeführt, kann eine neue Executable durch den Befehl `mvn clean package -Pproduction` erzeugt werden.
 
-> Bevor die Executable ausgeführt werden kann muss möglicherweise erst eine Execute-Berechtigung für die Datei gesetzt werden `$ sudo chmod +x pusl-1.0.0.jar`
+> Bevor die Executable ausgeführt werden kann muss möglicherweise erst eine Execute-Berechtigung für die Datei gesetzt werden  `$ sudo chmod +x pusl-1.0.0.jar`
 
 # SSL/TLS
 
