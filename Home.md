@@ -5,7 +5,7 @@
 Hier finden Sie Informationen Benutzung, Administration und Entwicklung von **pusl**
 
  * [Installation](https://github.com/pusl-tud/pusl/wiki/Installation)
- * Datenbankschema
+ * [Datenbankschema](https://github.com/pusl-tud/pusl/wiki/Datenbankschema)
 
 # Benutzerhandbuch
 
