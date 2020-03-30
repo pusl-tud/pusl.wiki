@@ -6,6 +6,7 @@ Hier finden Sie Informationen Benutzung, Administration und Entwicklung von **pu
 
  * [Installation](https://github.com/pusl-tud/pusl/wiki/Installation)
  * [Datenbankschema](https://github.com/pusl-tud/pusl/wiki/Datenbankschema)
+ * [Javadoc](https://pusl-tud.github.io/pusl/apidocs/)
 
 # Benutzerhandbuch
 
