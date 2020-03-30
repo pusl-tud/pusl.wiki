@@ -11,6 +11,8 @@ Die **pusl**-Executable-JAR befindet sich im Projektverzeichnis unter [install/p
 Befindet man sich im selben Verzeichnis wie die Datei, kann auf Unix-Systemen **pusl** direkt durch den Befehl  
 `./pusl-1.0.0.jar` ausgeführt werden.
 
+Per default startet **pusl** auf dem port 8080.
+
 Wurden Veränderungen am Quellcode durchgeführt, kann eine neue Executable durch den Befehl  
 `mvn clean package -Pproduction` erzeugt werden.
 
