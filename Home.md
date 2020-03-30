@@ -2,7 +2,7 @@
 
 # Willkommen im pusl Wiki
 
-Hier finden Sie Informationen Benutzung, Administration und Entwicklung von **pusl**
+Hier finden Sie Informationen zur Benutzung, Administration und Entwicklung von **pusl**.
 
  * [Installation](https://github.com/pusl-tud/pusl/wiki/Installation)
  * [Datenbankschema](https://github.com/pusl-tud/pusl/wiki/Datenbankschema)
