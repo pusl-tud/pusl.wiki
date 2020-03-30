@@ -17,6 +17,14 @@ Wurden Veränderungen am Quellcode durchgeführt, kann eine neue Executable durc
 > Bevor die Executable ausgeführt werden kann muss möglicherweise erst eine Execute-Berechtigung für die Datei gesetzt werden  
 `$ sudo chmod +x pusl-1.0.0.jar`
 
+### init.d service
+
+# Konfiguration
+
+Konfiguration der Applikation ist über eine `application.properties` Datei möglich, welche sich im gleichen Verzeichnis wie die Executable befindet.  
+Es ist möglich das Log-Level, sowie Server-port und Datenbank-Credentials zu konfigurieren.  
+eine Beispiel-Datei befindet sich unter
+
 # SSL/TLS
 
 Um den Zugriff auf das System verschlüsselt über HTTPS zu ermöglichen wird eine NGINX reverse-proxy empfohlen.
