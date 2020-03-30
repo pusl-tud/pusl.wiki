@@ -29,11 +29,8 @@ den **pusl**-Service zu erstellen.
 
 Um **pusl** bei Systemstart automatisch auszuführen ist folgender Befehl nötig:  
 `sudo update-rc.d pusl defaults`
-Der **pusl**-Service lässt sich nun über  
-`sudo service pusl start`  
-starten und über  
-`sudo service pusl stop`  
-beenden.
+
+Der **pusl**-Service lässt sich nun über `sudo service pusl start` starten und über `sudo service pusl stop` beenden.
 
 # Konfiguration
 
