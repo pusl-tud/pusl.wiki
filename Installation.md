@@ -21,6 +21,19 @@ Wurden Veränderungen am Quellcode durchgeführt, kann eine neue Executable durc
 
 ### init.d service
 
+**pusl** lässt sich einfach als init.d service konfigurieren um die Anwendung automatisch bei einem Server-Neustart auszuführen.  
+
+Befindet sich die JAR beispielsweise in `/opt/pusl`, ist es möglich über den Befehl: 
+`sudo ln -s /opt/pusl-1.0.0.jar /etc/init.d/pusl`  
+den **pusl**-Service zu erstellen.  
+Um **pusl** bei Systemstart automatisch auszuführen ist folgender Befehl nötig:
+`sudo update-rc.d pusl defaults`
+Der **pusl**-Service lässt sich nun über 
+`sudo service pusl start`  
+starten und über  
+`sudo service pusl stop`
+beenden.
+
 # Konfiguration
 
 Konfiguration der Applikation ist über eine `application.properties` Datei möglich, welche sich im gleichen Verzeichnis wie die Executable befindet.  
