@@ -43,7 +43,7 @@ Es wird stark empfohlen **pusl** als eigenen Nutzer mit eingeschränkten Zugriff
 
 Konfiguration der Applikation ist über eine `application.properties` Datei möglich, welche sich im gleichen Verzeichnis wie die Executable befinden muss.  
 Es ist möglich das Log-Level, sowie Server-port und Datenbank-Credentials zu konfigurieren.  
-eine Beispiel-Datei findet sich in installation/application.properties
+Eine Beispiel-Datei findet sich in installation/application.properties
 
 Es wird stark empfohlen den Datenbankzugriff auf MongoDB mittels Authentifizierung durchzuführen.  
 Eine Anleitung zur Einrichtung von Authentifizierung in MongoDB findet sich auf der [MongoDB Webseite](https://docs.mongodb.com/manual/tutorial/enable-authentication/).  
