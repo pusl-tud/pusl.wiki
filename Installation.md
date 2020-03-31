@@ -7,7 +7,7 @@ Eine Anleitung hierzu findet sich auf der Webseite von [MongoDB](https://docs.mo
 
 ### Executable
 
-Die **pusl**-Executable-JAR befindet sich im Projektverzeichnis unter [install/pusl-1.0.0.jar](https://github.com/pusl-tud/pusl/blob/master/install/pusl-1.0.0.jar).
+Die **pusl**-Executable-JAR befindet sich im Projektverzeichnis unter [install/pusl-1.0.0.jar](https://github.com/pusl-tud/pusl/blob/master/install/pusl-1.0.0.jar?raw=true).
 Befindet man sich im selben Verzeichnis wie die Datei, kann auf Unix-Systemen **pusl** direkt durch den Befehl  
 `./pusl-1.0.0.jar` ausgeführt werden.
 
@@ -43,7 +43,7 @@ Es wird stark empfohlen **pusl** als eigenen Nutzer mit eingeschränkten Zugriff
 
 Konfiguration der Applikation ist über eine `application.properties` Datei möglich, welche sich im gleichen Verzeichnis wie die Executable befinden muss.  
 Es ist möglich das Log-Level, sowie Server-port und Datenbank-Credentials zu konfigurieren.  
-Eine Beispiel-Datei findet sich in installation/application.properties
+Eine Beispiel-Datei findet sich in [install/application.properties](https://github.com/pusl-tud/pusl/blob/master/install/application.properties?raw=true)
 
 Es wird stark empfohlen den Datenbankzugriff auf MongoDB mittels Authentifizierung durchzuführen.  
 Eine Anleitung zur Einrichtung von Authentifizierung in MongoDB findet sich auf der [MongoDB Webseite](https://docs.mongodb.com/manual/tutorial/enable-authentication/).  
